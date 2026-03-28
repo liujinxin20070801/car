@@ -1,0 +1,32 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Car Animation</title>
+<style>
+body {
+    background: #f5f5f5;
+}
+.car {
+    position: absolute;
+    width: 100px;
+    animation: move 5s linear forwards;
+}
+
+@keyframes move {
+    0% {
+        top: 20px;
+        left: 20px;
+        transform: scale(0.5);
+    }
+    100% {
+        top: 80%;
+        left: 80%;
+        transform: scale(2);
+    }
+}
+</style>
+</head>
+<body>
+<img class="car" src="https://pic.616pic.com/ys_bnew_img/00/07/15/6QFzejjBfj.jpg" alt="Car">
+</body>
+</html>
